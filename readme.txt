@@ -18,6 +18,8 @@ https://www.youtube.com/watch?v=07rIF-qEWgA
 
 Simply **drag**, **drop**, and **customize** your timeline stories without writing a single line of code.
 
+[Check Free Version Demos](https://cooltimeline.com/elementor-widget/vertical-timeline-widget-for-elementor/?utm_source=vtwe_plugin&utm_medium=readme&utm_campaign=demo&utm_content=view_free_demos) | [Pro Demos](https://cooltimeline.com/demo/elementor-timeline-widget/?utm_source=vtwe_plugin&utm_medium=readme&utm_campaign=demo&utm_content=view_pro_demos) | [Buy Pro](https://cooltimeline.com/plugin/elementor-timeline-widget-pro/?utm_source=vtwe_plugin&utm_medium=readme&utm_campaign=get_pro&utm_content=buy_pro#pricing)
+
 ### Key Features
 * **Vertical Timeline Layouts:** Display your timeline in a one-sided or both-sided vertical layout that alternates stories on the left and right side.
 
@@ -31,8 +33,6 @@ Simply **drag**, **drop**, and **customize** your timeline stories without writi
 
 * **Fully Responsive:** This plugin is fully responsive, ensuring that your timeline displays perfectly on all screen sizes.
 
-**[Check Demos](https://cooltimeline.com/elementor-widget/vertical-timeline-widget-for-elementor/?utm_source=vtwe_plugin&utm_medium=readme&utm_campaign=get_pro&utm_content=check_demos)**
-                
 ### Upgrade to Pro Version
 You have to upgrade to **[Timeline Widget Pro](https://cooltimeline.com/plugin/elementor-timeline-widget-pro/?utm_source=vtwe_plugin&utm_medium=readme&utm_campaign=get_pro&utm_content=upgrade_to_pro#pricing)** to unlock more advanced features like: 
 * **Layout Options:** Choose from Vertical, Horizontal, and more timeline layouts to match your design needs.
